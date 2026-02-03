@@ -1,0 +1,14 @@
+# input / output data (do not commit)
+*.csv
+*.xlsx
+
+# folders (do not commit)
+取り出し/
+output/
+out/
+logs/
+log/
+
+# windows
+Thumbs.db
+Desktop.ini
